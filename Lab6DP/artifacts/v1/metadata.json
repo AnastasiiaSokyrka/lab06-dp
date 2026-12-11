@@ -1,0 +1,23 @@
+{
+    "version": "v1",
+    "date": "2026-12-11T09:32:07.621482+00:00",
+    "model": "forest",
+    "scaler": "none",
+    "selected_features": "all",
+    "metrics_val": {
+        "mae": 16785.781619917376,
+        "rmse": 24681.64726226287,
+        "r2": 0.9030120913814395
+    },
+    "metrics_test": {
+        "mae": 17334.7585761035,
+        "rmse": 26897.628472726734,
+        "r2": 0.9049340095756019
+    },
+    "library_versions": {
+        "scikit-learn": "1.5.2",
+        "pandas": "2.2.3",
+        "numpy": "1.26.4",
+        "joblib": "1.4.2"
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "houses": [
+        {
+            "OverallQual": 5.0,
+            "GrLivArea": 1344.0,
+            "FirstFlrSF": 672.0,
+            "TotalBsmtSF": 672.0,
+            "GarageCars": 1.0,
+            "YearBuilt": 1920.0,
+            "YrSold": 2009.0,
+            "FullBath": 1.0,
+            "TotRmsAbvGrd": 6.0,
+            "Neighborhood": "IDOTRR",
+            "KitchenQual": "TA",
+            "CentralAir": "Y"
+        },
+        {
+            "OverallQual": 5.0,
+            "GrLivArea": 954.0,
+            "FirstFlrSF": 954.0,
+            "TotalBsmtSF": 911.0,
+            "GarageCars": 2.0,
+            "YearBuilt": 1976.0,
+            "YrSold": 2006.0,
+            "FullBath": 1.0,
+            "TotRmsAbvGrd": 6.0,
+            "Neighborhood": "CollgCr",
+            "KitchenQual": "TA",
+            "CentralAir": "Y"
+        },
+        {
+            "OverallQual": 8.0,
+            "GrLivArea": 2262.0,
+            "FirstFlrSF": 1482.0,
+            "TotalBsmtSF": 1482.0,
+            "GarageCars": 3.0,
+            "YearBuilt": 2003.0,
+            "YrSold": 2008.0,
+            "FullBath": 2.0,
+            "TotRmsAbvGrd": 10.0,
+            "Neighborhood": "Timber",
+            "KitchenQual": "Gd",
+            "CentralAir": "Y"
+        },
+        {
+            "OverallQual": 9.0,
+            "GrLivArea": 2184.0,
+            "FirstFlrSF": 1130.0,
+            "TotalBsmtSF": 1104.0,
+            "GarageCars": 3.0,
+            "YearBuilt": 2008.0,
+            "YrSold": 2009.0,
+            "FullBath": 2.0,
+            "TotRmsAbvGrd": 10.0,
+            "Neighborhood": "NridgHt",
+            "KitchenQual": "Ex",
+            "CentralAir": "Y"
+        },
+        {
+            "OverallQual": 6.0,
+            "GrLivArea": 1337.0,
+            "FirstFlrSF": 1337.0,
+            "TotalBsmtSF": 1237.0,
+            "GarageCars": 2.0,
+            "YearBuilt": 1998.0,
+            "YrSold": 2006.0,
+            "FullBath": 2.0,
+            "TotRmsAbvGrd": 5.0,
+            "Neighborhood": "Mitchel",
+            "KitchenQual": "TA",
+            "CentralAir": "Y"
+        }
+    ],
+    "predictions": [
+        111338.21,
+        137179.5,
+        309485.975,
+        347800.775,
+        172685.595
+    ]
+}

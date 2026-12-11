@@ -1,0 +1,57 @@
+{
+    "valid_house": {
+        "OverallQual": 8,
+        "GrLivArea": 1850,
+        "FirstFlrSF": 1100,
+        "TotalBsmtSF": 900,
+        "GarageCars": 2,
+        "YearBuilt": 2000,
+        "YrSold": 2009,
+        "FullBath": 2,
+        "TotRmsAbvGrd": 7,
+        "Neighborhood": "NAmes",
+        "KitchenQual": "Gd",
+        "CentralAir": "Y"
+    },
+    "negative_area": {
+        "OverallQual": 8,
+        "GrLivArea": -100,
+        "FirstFlrSF": 1100,
+        "TotalBsmtSF": 900,
+        "GarageCars": 2,
+        "YearBuilt": 2000,
+        "YrSold": 2009,
+        "FullBath": 2,
+        "TotRmsAbvGrd": 7,
+        "Neighborhood": "NAmes",
+        "KitchenQual": "Gd",
+        "CentralAir": "Y"
+    },
+    "missing_field": {
+        "GrLivArea": 1850,
+        "FirstFlrSF": 1100,
+        "TotalBsmtSF": 900,
+        "GarageCars": 2,
+        "YearBuilt": 2000,
+        "YrSold": 2009,
+        "FullBath": 2,
+        "TotRmsAbvGrd": 7,
+        "Neighborhood": "NAmes",
+        "KitchenQual": "Gd",
+        "CentralAir": "Y"
+    },
+    "unknown_neighborhood": {
+        "OverallQual": 8,
+        "GrLivArea": 1850,
+        "FirstFlrSF": 1100,
+        "TotalBsmtSF": 900,
+        "GarageCars": 2,
+        "YearBuilt": 2000,
+        "YrSold": 2009,
+        "FullBath": 2,
+        "TotRmsAbvGrd": 7,
+        "Neighborhood": "UnknownDistrict",
+        "KitchenQual": "Gd",
+        "CentralAir": "Y"
+    }
+}

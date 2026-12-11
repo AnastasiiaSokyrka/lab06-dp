@@ -1,0 +1,34 @@
+random_state: 42
+version: v1
+rare_threshold: 0.01
+selected_features: 15
+
+models:
+  dummy:
+    class: models.DummyModel
+    params:
+      strategy: median
+
+  ridge:
+    class: models.RidgeModel
+    params:
+      alpha: 10.0
+
+  forest:
+    class: models.ForestModel
+    params:
+      n_estimators: 200
+      random_state: 42
+
+scalers:
+  standard: sklearn.preprocessing.StandardScaler
+  minmax: sklearn.preprocessing.MinMaxScaler
+  none: preprocessing.NoScaler
+
+experiments:
+  - [dummy, none, true, false]
+  - [ridge, standard, false, false]
+  - [ridge, standard, true, false]
+  - [ridge, standard, true, true]
+  - [ridge, minmax, true, false]
+  - [forest, none, true, false]
